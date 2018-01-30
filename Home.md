@@ -1,4 +1,4 @@
-Wings是一个轻量级的Android开发集成工具包，包含了开发中使用频率很高的一些工具，目前已有的功能如下：
+Wings是我封装的一个轻量级Android开发集成工具包，包含了开发中使用频率很高的一些工具，目前已有的功能如下：
 
 - Debug环境下安装会自动添加[LeakCanary](https://github.com/square/leakcanary)和[Stetho](https://github.com/facebook/stetho)
 - 提供MVP结构的Activity/Fragment基类，包含RxJava配合的Presenter
