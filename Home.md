@@ -2,7 +2,7 @@ Wings是我封装的一个轻量级Android开发集成工具包，包含了开�
 
 - Debug环境下安装会自动添加[LeakCanary](https://github.com/square/leakcanary)和[Stetho](https://github.com/facebook/stetho)
 - 提供MVP结构的Activity/Fragment基类，包含RxJava配合的Presenter
-- 网络请求（基于Retrofit+RxJava2）
+- 网络请求（基于Retrofit2+RxJava2）
 - 图片加载（基于Glide）
 - 上传/下载过程监听管理（用于监听以OkHttp为网络请求框架的上传和下载过程，copy了[ProgressManager](https://github.com/JessYanCoding/ProgressManager)）
 - 日志管理（使用开源项目[KLog](https://github.com/ZhaoKaiQiang/KLog)）
