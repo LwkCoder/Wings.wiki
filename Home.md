@@ -12,5 +12,6 @@ Wings是我封装的一个轻量级Android开发集成工具包，包含了开�
 - 轻量级自定义ActionBar（使用开源项目[ComActionBar](https://github.com/Vanish136/ComActionBar)）
 - 二维码相关功能（封装基于[BGAQRCode-Android](https://github.com/bingoogolapple/BGAQRCode-Android)）
 - 很多很多工具类（大多来自[AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode)）
+- 一些自定义控件（多数是参考别人修改的）
 
 **本Wiki内不包含引用到的第三方开源项目的使用文档，如有需要可点击上面的链接去找对应文档**
