@@ -59,7 +59,7 @@ RxJava和MVP模式的好处不多说，两者配合起来可以帮助开发者�
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState)
     {
-        beforeOnCreate(savedInstanceState); //执行预操作，例如子类可以在这里设置状态栏变色
+        beforeOnCreate(savedInstanceState); //子类重写，执行预操作，例如子类可以在这里设置状态栏变色
         super.onCreate(savedInstanceState);
         getIntentData(getIntent(), false); //子类重写，用来接收Intent数据，
         //设置ContentView
@@ -71,6 +71,12 @@ RxJava和MVP模式的好处不多说，两者配合起来可以帮助开发者�
         initData(savedInstanceState); //子类实现，初始化数据
     }
    ```
+
+-`MvpBaseActivity`/`MvpBaseFragment`：增加MVP模式，子类继承后需要实现`IBaseView`接口，并创建`BasePresenter`的子类实现
+
+- `RxMvpBaseActivity`/`RxMvpBaseFragment`：增加RxJava的配合，子类继承后需要`IRxBaseView`接口（继承自`IBaseView`），并创建`RxBasePresenter`（继承自`BasePresenter`）。相比较父类，主要增加的功能就是利用RxJava帮助Presenter层可以监听到View层的生命周期。
+
+**这上面的介绍比较简单，具体还是配合Demo一起看比较好**
    
 
 
