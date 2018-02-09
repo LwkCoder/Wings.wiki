@@ -51,7 +51,6 @@ Wings内部定义了很多基类，使用者能更方便的理清Activity和Frag
 ## RxMvpBaseActivity、RxMvpBaseFragment
 RxJava和MVP模式的好处不多说，两者配合起来可以帮助开发者大大降低数据和View的耦合度，业务逻辑再复杂也能做到行云流水。
 <br />
-### 继承关系
 `RxMvpBaseActivity`/`RxMvpBaseFragment`-->`MvpBaseActivity`/`MvpBaseFragment`-->`BaseActivity`/`BaseFragment`<br />
 
 - `BaseActivity`/`BaseFragment`：大部分作用就是简单划分下初始化界面的流程，提供一些便捷方法，以Activity为例：
@@ -72,7 +71,7 @@ RxJava和MVP模式的好处不多说，两者配合起来可以帮助开发者�
     }
    ```
 
--`MvpBaseActivity`/`MvpBaseFragment`：增加MVP模式，子类继承后需要实现`IBaseView`接口，并创建`BasePresenter`的子类实现
+- `MvpBaseActivity`/`MvpBaseFragment`：增加MVP模式，子类继承后需要实现`IBaseView`接口，并创建`BasePresenter`的子类实现
 
 - `RxMvpBaseActivity`/`RxMvpBaseFragment`：增加RxJava的配合，子类继承后需要`IRxBaseView`接口（继承自`IBaseView`），并创建`RxBasePresenter`（继承自`BasePresenter`）。相比较父类，主要增加的功能就是利用RxJava帮助Presenter层可以监听到View层的生命周期。
 
