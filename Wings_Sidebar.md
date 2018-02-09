@@ -22,4 +22,8 @@
 * [上传/下载进度监听](https://github.com/Vanish136/Wings/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E6%A8%A1%E5%9D%97#%E4%B8%8A%E4%BC%A0%E4%B8%8B%E8%BD%BD%E8%BF%9B%E5%BA%A6%E7%9A%84%E7%9B%91%E5%90%AC)
 
 ### 工具类和自定义控件
-* [工具类和自定义控件](https://github.com/Vanish136/Wings/wiki/%E5%90%84%E7%A7%8D%E5%B7%A5%E5%85%B7%E7%B1%BB%E5%92%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6)
+* [ShapeImageView、RoundDiffImageView](https://github.com/Vanish136/Wings/wiki/%E5%90%84%E7%A7%8D%E5%B7%A5%E5%85%B7%E7%B1%BB%E5%92%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6#shapeimageviewrounddiffimageview)
+* [图片选择](https://github.com/Vanish136/Wings/wiki/%E5%90%84%E7%A7%8D%E5%B7%A5%E5%85%B7%E7%B1%BB%E5%92%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6#%E5%9B%BE%E7%89%87%E9%80%89%E6%8B%A9)
+* [RecyclerView适配器](https://github.com/Vanish136/Wings/wiki/%E5%90%84%E7%A7%8D%E5%B7%A5%E5%85%B7%E7%B1%BB%E5%92%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6#recyclerview%E9%80%82%E9%85%8D%E5%99%A8)
+* [权限申请](https://github.com/Vanish136/Wings/wiki/%E5%90%84%E7%A7%8D%E5%B7%A5%E5%85%B7%E7%B1%BB%E5%92%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6#%E6%9D%83%E9%99%90%E7%94%B3%E8%AF%B7)
+* [自定义ActionBar](https://github.com/Vanish136/Wings/wiki/%E5%90%84%E7%A7%8D%E5%B7%A5%E5%85%B7%E7%B1%BB%E5%92%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6#%E8%87%AA%E5%AE%9A%E4%B9%89actionbar)
