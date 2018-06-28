@@ -16,6 +16,8 @@
 * [请求流程示意图](https://github.com/Vanish136/Wings/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E6%A8%A1%E5%9D%97#%E8%AF%B7%E6%B1%82%E6%B5%81%E7%A8%8B%E7%A4%BA%E6%84%8F%E5%9B%BE)
 * [初始化设置](https://github.com/Vanish136/Wings/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E6%A8%A1%E5%9D%97#%E5%88%9D%E5%A7%8B%E5%8C%96%E8%AE%BE%E7%BD%AE)
 * [API方法](https://github.com/Vanish136/Wings/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E6%A8%A1%E5%9D%97#api%E6%96%B9%E6%B3%95)
+*[缓存说明]
+(https://github.com/Vanish136/Wings/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E6%A8%A1%E5%9D%97#%E7%BC%93%E5%AD%98%E8%AF%B4%E6%98%8E)
 * [拦截器](https://github.com/Vanish136/Wings/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E6%A8%A1%E5%9D%97#%E6%8B%A6%E6%88%AA%E5%99%A8)
 * [自定义网络请求结果模型](https://github.com/Vanish136/Wings/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E6%A8%A1%E5%9D%97#%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E7%BB%93%E6%9E%9C%E6%A8%A1%E5%9E%8B)
 * [自定义Retrofit的Service请求](https://github.com/Vanish136/Wings/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82%E6%A8%A1%E5%9D%97#%E8%87%AA%E5%AE%9A%E4%B9%89retrofit%E7%9A%84service%E8%AF%B7%E6%B1%82)
