@@ -1,8 +1,12 @@
 ### 概述
 * [概述](https://github.com/Vanish136/Wings/wiki)
 
-### 基础结构和MVP模式
-* [BaseApplication](https://github.com/Vanish136/Wings/wiki/%E5%9F%BA%E7%A1%80%E7%BB%93%E6%9E%84%E5%92%8CMVP%E6%A8%A1%E5%BC%8F#baseapplication)
+### 初始化Wings
+* [初始化操作类WingsInitOpeartor](https://github.com/Vanish136/Wings/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96Wings#%E5%88%9D%E5%A7%8B%E5%8C%96%E6%93%8D%E4%BD%9C%E7%B1%BBwingsinitopeartor)
+* [直接继承WingsApplication](https://github.com/Vanish136/Wings/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96Wings#%E6%8E%A8%E8%8D%90%E7%9B%B4%E6%8E%A5%E7%BB%A7%E6%89%BFwingsapplication)
+* [在自己的Application中调用Wings.init()](https://github.com/Vanish136/Wings/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96Wings#%E5%9C%A8%E8%87%AA%E5%B7%B1%E7%9A%84application%E4%B8%AD%E8%B0%83%E7%94%A8wingsinit)
+
+### MVP模式
 * [RxMvpBaseActivity、RxMvpBaseFragment](https://github.com/Vanish136/Wings/wiki/%E5%9F%BA%E7%A1%80%E7%BB%93%E6%9E%84%E5%92%8CMVP%E6%A8%A1%E5%BC%8F#rxmvpbaseactivityrxmvpbasefragment)
 
 ### 图片加载模块
