@@ -149,5 +149,12 @@ public class AppApplication extends Application
         super.onCreate();
         Wings.init(new AppInitOptions(this));
     }
+
+    @Override
+    public void onTerminate()
+    {
+        Wings.onDestory();
+        super.onTerminate();
+    }
 }
 ```
