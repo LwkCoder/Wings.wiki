@@ -7,7 +7,7 @@ Wings是我封装的一个轻量级Android开发集成工具包，包含了开�
 - 上传/下载过程监听管理（用于监听以OkHttp为网络请求框架的上传和下载过程，copy了[ProgressManager](https://github.com/JessYanCoding/ProgressManager)）
 - 日志管理（使用开源项目[KLog](https://github.com/ZhaoKaiQiang/KLog)）
 - 图片选择（使用开源项目[ImagePicker](https://github.com/Vanish136/ImagePicker)）
-- 6.0权限申请（使用开源项目[RTPermission](https://github.com/Vanish136/RTPermission)）
+- 权限申请（使用开源项目[AndPermission](https://github.com/yanzhenjie/AndPermission)）
 - RecyclerView适配器（使用开源项目[RecyclerViewAdapter](https://github.com/Vanish136/RecyclerViewAdapter)）
 - 轻量级自定义ActionBar（使用开源项目[ComActionBar](https://github.com/Vanish136/ComActionBar)）
 - 二维码相关功能（封装基于[BGAQRCode-Android](https://github.com/bingoogolapple/BGAQRCode-Android)）
