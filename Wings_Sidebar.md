@@ -5,7 +5,8 @@
 * [初始化操作类WingsInitOpeartor](https://github.com/Vanish136/Wings/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96Wings#%E5%88%9D%E5%A7%8B%E5%8C%96%E6%93%8D%E4%BD%9C%E7%B1%BBwingsinitopeartor)
 * [直接继承WingsApplication](https://github.com/Vanish136/Wings/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96Wings#%E6%8E%A8%E8%8D%90%E7%9B%B4%E6%8E%A5%E7%BB%A7%E6%89%BFwingsapplication)
 * [在自己的Application中调用Wings.init()](https://github.com/Vanish136/Wings/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96Wings#%E5%9C%A8%E8%87%AA%E5%B7%B1%E7%9A%84application%E4%B8%AD%E8%B0%83%E7%94%A8wingsinit)
-
+### MVP模版
+* [使用AS Template](https://github.com/Vanish136/Wings/wiki/MVP%E6%A8%A1%E7%89%88Template)
 ### 图片加载模块
 * [设置公共参数](https://github.com/Vanish136/Wings/wiki/%E5%9B%BE%E7%89%87%E5%8A%A0%E8%BD%BD%E6%A8%A1%E5%9D%97#%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%85%B1%E5%8F%82%E6%95%B0)
 * [API方法](https://github.com/Vanish136/Wings/wiki/%E5%9B%BE%E7%89%87%E5%8A%A0%E8%BD%BD%E6%A8%A1%E5%9D%97#api%E6%96%B9%E6%B3%95)
