@@ -7,14 +7,11 @@ public class DemoApplication extends Application
     public void onCreate()
     {
         super.onCreate();
-        AppConfig.WX_APP_ID = BuildConfig.WX_APP_ID;
-        AppConfig.WX_APP_SECRET = BuildConfig.WX_APP_SECRET;
-        ApiURL.HOST = BuildConfig.HOST;
 
         WingsInitOptions options = new WingsInitOptions();
         options.setApplicationContext(this);
-        options.setApiBaseUrl(ApiURL.HOST);
-        options.setDebugMode(BuildConfig.DEBUG);
+        options.setApiBaseUrl(xxxx);
+        options.setDebugMode(true/false);
         options.setCrashFilePath(xxxx);
         options.setCrashListener(new CrashUtils.OnCrashListener());
 
