@@ -2,7 +2,7 @@
 * [概述](https://github.com/Vanish136/Wings/wiki)
 
 ### 初始化Wings
-* [初始化Wings](https://github.com/Vanish136/Wings/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96Wings#%E5%88%9D%E5%A7%8B%E5%8C%96%E6%93%8D%E4%BD%9C%E7%B1%BBwingsinitopeartor)
+* [初始化Wings](https://github.com/Vanish136/Wings/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96Wings#%E5%88%9D%E5%A7%8B%E5%8C%96%E9%85%8D%E7%BD%AE%E7%B1%BBwingsinitoptions)
 ### MVP模版
 * [使用AS Template](https://github.com/Vanish136/Wings/wiki/MVP%E6%A8%A1%E7%89%88Template)
 ### 图片加载模块
