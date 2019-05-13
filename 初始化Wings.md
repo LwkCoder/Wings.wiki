@@ -18,7 +18,7 @@ public class DemoApplication extends Application
         //网络请求全局配置参数
         ApiGlobalOptions apiOptions=options.getRxHttpGlobalOptions();
 
-        //图片加载全局配置餐宿
+        //图片加载全局配置参数
         ImageGlobalOptions imgOptions=options.getImageLoaderGloablOptions();
         
         Wings.init(options);
